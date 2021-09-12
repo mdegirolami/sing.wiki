@@ -1,1 +1,1 @@
-## Welcome to the stay wiki
+## Welcome to the sing wiki
